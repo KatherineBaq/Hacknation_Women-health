@@ -2,6 +2,18 @@
 
 This is the repository for the Hacknation Hackathon focused on women's health.
 
+## Datasets
+
+Both datasets are downloaded from PhysioNet into `data/` (see `.gitignore` — the
+raw dataset folders are not committed to this repository):
+
+- [**EDaST — Endometriosis Daily Symptom Tracking Dataset**](https://physionet.org/content/ki-endolist/1.0.0/) ("Endolist"): longitudinal, individualized daily symptom tracking from participants already diagnosed with endometriosis, plus onboarding data (demographics, family history, comorbidities, medications) and a symptom-to-MedDRA mapping.
+- [**mcPHASES — a dataset of physiological, hormonal, and self-reported events and symptoms for menstrual health tracking with wearables**](https://physionet.org/content/mcphases/1.0.0/): a general menstrual-health cohort (not screened for endometriosis) combining Fitbit/wearable sensor data, Mira fertility-monitor hormone readings, and daily self-reported symptom surveys.
+
+`endiometriosis.ipynb` uses Endolist as the endometriosis "case" group and
+mcPHASES as the unscreened "control" group, since Endolist alone has no
+non-endometriosis participants to compare against.
+
 ## Loading the data
 
 The repository contains a typed, memory-conscious loader in `data_loader.py`.
