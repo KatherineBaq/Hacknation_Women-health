@@ -41,3 +41,40 @@ See `endiometriosis.ipynb` for a guided example. Timestamp fields in mcPHASES
 contain a time of day rather than a calendar date, so the loader represents them
 as pandas timedeltas. IDs and study-day fields use nullable integers, and boolean
 fields use pandas' nullable boolean dtype.
+
+## Deep-analysis pipeline (`endo-stat-analysis/`)
+
+A separate, reproducible 10-stage pipeline (`run.py` + `stages/`) that profiles
+both datasets independently — mcPHASES's wearable/hormone/self-report signals
+against menstrual cycle phase, and ki-endolist's confirmed-diagnosis patient
+histories:
+
+```bash
+cd endo-stat-analysis
+pip install -r requirements.txt
+python3 run.py
+```
+
+This regenerates `output/` from the raw CSVs: 8 figures, per-stage `stage*.json`
+stats, and `output/SUMMARY.md` (every number traceable to its JSON). See
+`endo-stat-analysis/README.md` for the full stage-by-stage breakdown and method
+notes (paired Friedman tests by cycle phase, a device/firmware confound the
+pipeline had to correct for, unit-mixing bugs found in `glucose.csv`, etc.), and
+`endo-stat-analysis/WEBSITE_COPY.md` for a plain-language write-up.
+
+**Headline findings:**
+
+- Temperature, heart-rate variability, cramps, bloating, and mood swings all
+  show statistically significant, paired-tested variation across menstrual
+  cycle phase — confirmed with real tracked wearable/self-report data.
+- Real measured hormones (LH, estrogen, progesterone metabolite) trace the
+  expected textbook cycle curve.
+- Lower heart-rate variability co-occurs with more bloating and breast
+  tenderness on the same days.
+- No consistent evidence that today's exercise predicts tomorrow's symptoms
+  (phase-controlled lagged check) — a reassuring null result.
+- From the ki-endolist cohort: a **median 10.5-year delay** between first
+  endometriosis symptoms and diagnosis (N=27) — the single most urgent number
+  in this analysis. None of the tested predictors of that delay (family
+  history, comorbidity count, age at menarche, BMI, surgery count) reached
+  significance at this sample size.
