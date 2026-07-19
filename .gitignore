@@ -1,0 +1,13 @@
+# Ignore dataset folders in the data directory
+/data/ki-endolist-endometriosis-longitudinal-individualized-symptoms-tracking-dataset-1.0.0/
+/data/mcphases-a-dataset-of-physiological-hormonal-and-self-reported-events-and-symptoms-for-menstrual-health-tracking-with-wearables-1.0.0/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# CatBoost training logs
+catboost_info/
