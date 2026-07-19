@@ -1,0 +1,26 @@
+{
+  "master_shape": [
+    5659,
+    68
+  ],
+  "join_hit_rates": {
+    "heart_rate": 0.962,
+    "calories": 0.999,
+    "distance": 0.978,
+    "steps": 0.978,
+    "wrist_temperature": 0.908,
+    "estimated_oxygen_variation": 0.964,
+    "sleep": 0.906,
+    "sleep_score": 0.897,
+    "resting_heart_rate": 1.0,
+    "respiratory_rate": 0.837,
+    "stress_score": 0.749,
+    "hrv": 0.855,
+    "computed_temperature": 0.797,
+    "active_minutes": 0.969,
+    "glucose": 0.549,
+    "hr_zones": 0.963,
+    "azm": 0.803,
+    "deep_sleep": 0.897
+  }
+}

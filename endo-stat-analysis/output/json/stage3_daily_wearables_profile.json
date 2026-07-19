@@ -1,0 +1,392 @@
+{
+  "sleep": {
+    "n_rows": 14765,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "sleep_start_day_in_study": 0.0,
+      "sleep_start_timestamp": 0.0,
+      "sleep_end_day_in_study": 0.0,
+      "sleep_end_timestamp": 0.0,
+      "duration": 0.0,
+      "minutestofallasleep": 0.0,
+      "minutesasleep": 0.0,
+      "minutesawake": 0.0,
+      "minutesafterwakeup": 0.0,
+      "timeinbed": 0.0,
+      "efficiency": 0.0,
+      "type": 0.0,
+      "infocode": 0.0,
+      "levels": 0.0,
+      "mainsleep": 0.0
+    },
+    "efficiency_stats": {
+      "count": 14765.0,
+      "mean": 93.675,
+      "std": 5.792,
+      "min": 15.0,
+      "25%": 92.0,
+      "50%": 95.0,
+      "75%": 97.0,
+      "max": 100.0
+    },
+    "minutesasleep_stats": {
+      "count": 14765.0,
+      "mean": 371.88,
+      "std": 146.22,
+      "min": 5.0,
+      "25%": 297.0,
+      "50%": 393.0,
+      "75%": 459.0,
+      "max": 1125.0
+    },
+    "minutesawake_stats": {
+      "count": 14765.0,
+      "mean": 50.952,
+      "std": 26.842,
+      "min": 0.0,
+      "25%": 35.0,
+      "50%": 52.0,
+      "75%": 68.0,
+      "max": 304.0
+    },
+    "timeinbed_stats": {
+      "count": 14765.0,
+      "mean": 423.076,
+      "std": 164.352,
+      "min": 60.0,
+      "25%": 341.0,
+      "50%": 451.0,
+      "75%": 524.0,
+      "max": 1137.0
+    }
+  },
+  "sleep_score": {
+    "n_rows": 5308,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "overall_score": 0.0,
+      "composition_score": 0.2997,
+      "revitalization_score": 0.0,
+      "duration_score": 0.2997,
+      "deep_sleep_in_minutes": 0.0008,
+      "resting_heart_rate": 0.0,
+      "restlessness": 0.0
+    },
+    "overall_score_stats": {
+      "count": 5308.0,
+      "mean": 76.704,
+      "std": 8.669,
+      "min": 30.0,
+      "25%": 72.0,
+      "50%": 78.0,
+      "75%": 83.0,
+      "max": 94.0
+    },
+    "restlessness_stats": {
+      "count": 5308.0,
+      "mean": 0.091,
+      "std": 0.031,
+      "min": 0.022,
+      "25%": 0.069,
+      "50%": 0.086,
+      "75%": 0.108,
+      "max": 0.265
+    },
+    "deep_sleep_in_minutes_stats": {
+      "count": 5304.0,
+      "mean": 77.706,
+      "std": 27.622,
+      "min": 0.0,
+      "25%": 59.0,
+      "50%": 77.0,
+      "75%": 96.0,
+      "max": 254.0
+    }
+  },
+  "resting_heart_rate": {
+    "n_rows": 13737,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "value": 0.0,
+      "error": 0.0
+    },
+    "value_stats": {
+      "count": 13737.0,
+      "mean": 63.751,
+      "std": 22.451,
+      "min": 0.0,
+      "25%": 64.17,
+      "50%": 69.787,
+      "75%": 74.076,
+      "max": 89.346
+    }
+  },
+  "respiratory_rate_summary": {
+    "n_rows": 6301,
+    "n_subjects": 40,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "full_sleep_breathing_rate": 0.0,
+      "full_sleep_standard_deviation": 0.0,
+      "full_sleep_signal_to_noise": 0.0,
+      "deep_sleep_breathing_rate": 0.0,
+      "deep_sleep_standard_deviation": 0.0,
+      "deep_sleep_signal_to_noise": 0.0,
+      "light_sleep_breathing_rate": 0.0,
+      "light_sleep_standard_deviation": 0.0,
+      "light_sleep_signal_to_noise": 0.0,
+      "rem_sleep_breathing_rate": 0.0,
+      "rem_sleep_standard_deviation": 0.0,
+      "rem_sleep_signal_to_noise": 0.0
+    },
+    "full_sleep_breathing_rate_stats": {
+      "count": 6301.0,
+      "mean": 15.398,
+      "std": 3.113,
+      "min": 0.0,
+      "25%": 14.4,
+      "50%": 15.6,
+      "75%": 16.8,
+      "max": 29.8
+    }
+  },
+  "stress_score": {
+    "n_rows": 7932,
+    "n_subjects": 36,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "stress_score": 0.0,
+      "sleep_points": 0.0,
+      "max_sleep_points": 0.0,
+      "responsiveness_points": 0.0,
+      "max_responsiveness_points": 0.0,
+      "exertion_points": 0.0,
+      "max_exertion_points": 0.0,
+      "status": 0.0,
+      "calculation_failed": 0.0
+    },
+    "stress_score_stats": {
+      "count": 7932.0,
+      "mean": 66.952,
+      "std": 26.349,
+      "min": 0.0,
+      "25%": 69.0,
+      "50%": 75.0,
+      "75%": 81.0,
+      "max": 94.0
+    }
+  },
+  "heart_rate_variability_details": {
+    "n_rows": 436262,
+    "n_subjects": 40,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "rmssd": 0.0,
+      "coverage": 0.0,
+      "low_frequency": 0.0,
+      "high_frequency": 0.0
+    },
+    "rmssd_stats": {
+      "count": 436262.0,
+      "mean": 54.993,
+      "std": 34.759,
+      "min": 0.0,
+      "25%": 31.022,
+      "50%": 46.412,
+      "75%": 69.22,
+      "max": 894.285
+    },
+    "low_frequency_stats": {
+      "count": 436262.0,
+      "mean": 1390.687,
+      "std": 1673.292,
+      "min": 6.678,
+      "25%": 379.433,
+      "50%": 828.493,
+      "75%": 1769.003,
+      "max": 66079.887
+    },
+    "high_frequency_stats": {
+      "count": 436262.0,
+      "mean": 948.049,
+      "std": 1303.76,
+      "min": 3.37,
+      "25%": 250.971,
+      "50%": 530.423,
+      "75%": 1140.186,
+      "max": 66964.692
+    }
+  },
+  "computed_temperature": {
+    "n_rows": 5575,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "sleep_start_day_in_study": 0.0,
+      "sleep_start_timestamp": 0.0,
+      "sleep_end_day_in_study": 0.0,
+      "sleep_end_timestamp": 0.0,
+      "type": 0.0,
+      "temperature_samples": 0.0,
+      "nightly_temperature": 0.0,
+      "baseline_relative_sample_sum": 0.068,
+      "baseline_relative_sample_sum_of_squares": 0.068,
+      "baseline_relative_nightly_standard_deviation": 0.068,
+      "baseline_relative_sample_standard_deviation": 0.068
+    },
+    "nightly_temperature_stats": {
+      "count": 5575.0,
+      "mean": 33.744,
+      "std": 0.944,
+      "min": 25.699,
+      "25%": 33.203,
+      "50%": 33.855,
+      "75%": 34.387,
+      "max": 36.431
+    }
+  },
+  "active_minutes": {
+    "n_rows": 5552,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "sedentary": 0.3339,
+      "lightly": 0.0,
+      "moderately": 0.0,
+      "very": 0.0
+    },
+    "moderately_stats": {
+      "count": 5552.0,
+      "mean": 14.787,
+      "std": 23.21,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 6.0,
+      "75%": 21.0,
+      "max": 276.0
+    },
+    "very_stats": {
+      "count": 5552.0,
+      "mean": 16.363,
+      "std": 26.655,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 4.0,
+      "75%": 23.0,
+      "max": 264.0
+    }
+  },
+  "time_in_heart_rate_zones": {
+    "n_rows": 5553,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "in_default_zone_3": 0.0,
+      "in_default_zone_2": 0.0,
+      "in_default_zone_1": 0.0,
+      "below_default_zone_1": 0.0
+    },
+    "in_default_zone_2_stats": {
+      "count": 5553.0,
+      "mean": 68.281,
+      "std": 119.954,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 10.0,
+      "75%": 87.0,
+      "max": 1057.0
+    },
+    "in_default_zone_3_stats": {
+      "count": 5553.0,
+      "mean": 419.241,
+      "std": 564.4,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1088.0,
+      "max": 1439.0
+    }
+  },
+  "active_zone_minutes": {
+    "n_rows": 154482,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "heart_zone_id": 0.0,
+      "total_minutes": 0.0
+    },
+    "total_minutes_stats": {
+      "count": 154482.0,
+      "mean": 1.113,
+      "std": 0.317,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 2.0
+    }
+  },
+  "glucose": {
+    "n_rows": 837130,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "timestamp": 0.0,
+      "glucose_value": 0.0015,
+      "glucose_mmol": 0.0015
+    },
+    "glucose_value_stats": {
+      "count": 835897.0,
+      "mean": 10.715,
+      "std": 22.594,
+      "min": 2.2,
+      "25%": 5.4,
+      "50%": 6.1,
+      "75%": 6.9,
+      "max": 253.0
+    },
+    "unit_mixing_bug": {
+      "frac_rows_in_mgdl": 0.0412,
+      "conversion_factor": 18.0182
+    }
+  }
+}

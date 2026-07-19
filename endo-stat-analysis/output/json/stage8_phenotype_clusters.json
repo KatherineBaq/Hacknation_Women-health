@@ -1,0 +1,24 @@
+{
+  "n_subjects": 40,
+  "mannwhitney_p": 0.057,
+  "cluster_means": {
+    "0": {
+      "hrv_rmssd": 59.12,
+      "resting_hr": 66.23,
+      "temp_amplitude": 0.1,
+      "steps": 7636.78,
+      "symptom_burden": 0.99
+    },
+    "1": {
+      "hrv_rmssd": 45.35,
+      "resting_hr": 39.75,
+      "temp_amplitude": 0.23,
+      "steps": 5648.18,
+      "symptom_burden": 0.7
+    }
+  },
+  "cluster_sizes": {
+    "0": 22,
+    "1": 18
+  }
+}

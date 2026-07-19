@@ -1,0 +1,50 @@
+{
+  "n_same_phase_day_pairs": 4868,
+  "results": {
+    "active_min_very_to_cramps_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": 0.013,
+      "wilcoxon_p": 0.8918
+    },
+    "active_min_very_to_fatigue_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": -0.051,
+      "wilcoxon_p": 0.052
+    },
+    "active_min_very_to_moodswing_ord": {
+      "n_subjects": 39,
+      "median_subject_rho": -0.024,
+      "wilcoxon_p": 0.0224
+    },
+    "steps_to_cramps_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": 0.012,
+      "wilcoxon_p": 0.8918
+    },
+    "steps_to_fatigue_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": -0.01,
+      "wilcoxon_p": 0.9901
+    },
+    "steps_to_moodswing_ord": {
+      "n_subjects": 39,
+      "median_subject_rho": -0.002,
+      "wilcoxon_p": 0.6537
+    },
+    "calories_to_cramps_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": -0.027,
+      "wilcoxon_p": 0.48
+    },
+    "calories_to_fatigue_ord": {
+      "n_subjects": 42,
+      "median_subject_rho": -0.013,
+      "wilcoxon_p": 0.4496
+    },
+    "calories_to_moodswing_ord": {
+      "n_subjects": 39,
+      "median_subject_rho": -0.037,
+      "wilcoxon_p": 0.3502
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "subject_info": {
+    "n_subjects": 42,
+    "gender_counts": {
+      "Woman": 37,
+      "Non-binary": 2,
+      "Gender Fluid": 1,
+      "Other": 1,
+      "Prefer not to say": 1
+    },
+    "ethnicity_counts": {
+      "East Asian": 14,
+      "Southeast Asian": 10,
+      "White": 9,
+      "Middle Eastern": 5,
+      "South Asian": 1,
+      "African": 1,
+      "Latina": 1,
+      "Caribbean": 1
+    },
+    "education_counts": {
+      "Some university/ post-secondary, no degree": 21,
+      "Bachelor's degree (e.g. BA, BS)": 10,
+      "High school degree or equivalent (e.g. GED)": 6,
+      "Doctorate or professional degree": 3,
+      "Master's degree (e.g. MA, MS, MEd)": 2
+    },
+    "sexually_active_counts": {
+      "No": 24,
+      "Yes": 15,
+      "Prefer not to say": 3
+    },
+    "menstrual_literacy_counts": {
+      "Medium": 23,
+      "High": 12,
+      "Low": 4,
+      "NaN": 1,
+      "Expert": 1,
+      "Non-existent": 1
+    },
+    "age_of_menarche_mean_sd": [
+      11.93,
+      1.16
+    ]
+  },
+  "data_quality_flags": {
+    "vo2max_sentinel_value": 21474.83647,
+    "vo2max_rows_affected_frac": 0.355,
+    "vo2max_subjects_affected": 20,
+    "mixed_type_likert_columns": [
+      "headaches",
+      "stress"
+    ],
+    "bmi_n_with_any_reading": 24,
+    "readme_documents_employment_income_but_columns_absent": true
+  },
+  "hormones_and_selfreport": {
+    "n_rows": 5659,
+    "n_subjects": 42,
+    "missingness": {
+      "id": 0.0,
+      "study_interval": 0.0,
+      "is_weekend": 0.0,
+      "day_in_study": 0.0,
+      "phase": 0.0,
+      "lh": 0.057,
+      "estrogen": 0.057,
+      "pdg": 0.671,
+      "flow_volume": 0.436,
+      "flow_color": 0.436,
+      "appetite": 0.412,
+      "exerciselevel": 0.412,
+      "headaches": 0.412,
+      "cramps": 0.412,
+      "sorebreasts": 0.412,
+      "fatigue": 0.411,
+      "sleepissue": 0.412,
+      "moodswing": 0.413,
+      "stress": 0.412,
+      "foodcravings": 0.412,
+      "indigestion": 0.412,
+      "bloating": 0.412,
+      "appetite_ord": 0.412,
+      "exerciselevel_ord": 0.412,
+      "headaches_ord": 0.412,
+      "cramps_ord": 0.412,
+      "sorebreasts_ord": 0.412,
+      "fatigue_ord": 0.411,
+      "sleepissue_ord": 0.412,
+      "moodswing_ord": 0.413,
+      "stress_ord": 0.412,
+      "foodcravings_ord": 0.412,
+      "indigestion_ord": 0.412,
+      "bloating_ord": 0.412,
+      "flow_volume_ord": 0.436
+    },
+    "phase_counts": {
+      "Luteal": 1912,
+      "Follicular": 1386,
+      "Fertility": 1281,
+      "Menstrual": 1079,
+      "NaN": 1
+    }
+  }
+}

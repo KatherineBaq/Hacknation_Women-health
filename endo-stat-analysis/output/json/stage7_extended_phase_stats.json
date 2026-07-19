@@ -1,0 +1,59 @@
+{
+  "glucose_mean": {
+    "label": "Glucose mean (mmol/L)",
+    "n_subjects_paired": 41,
+    "friedman_chi2": 10.2,
+    "friedman_p": 0.01694037352253353,
+    "kendalls_w_effect_size": 0.083,
+    "phase_means": {
+      "Menstrual": 6.184,
+      "Follicular": 6.06,
+      "Fertility": 6.124,
+      "Luteal": 6.21
+    },
+    "phase_sems": {
+      "Menstrual": 0.0852,
+      "Follicular": 0.0762,
+      "Fertility": 0.068,
+      "Luteal": 0.0785
+    }
+  },
+  "azm_total_minutes": {
+    "label": "Active Zone Minutes (total/day)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 10.4,
+    "friedman_p": 0.015454827216857911,
+    "kendalls_w_effect_size": 0.083,
+    "phase_means": {
+      "Menstrual": 37.033,
+      "Follicular": 36.079,
+      "Fertility": 42.899,
+      "Luteal": 34.548
+    },
+    "phase_sems": {
+      "Menstrual": 3.3695,
+      "Follicular": 2.4471,
+      "Fertility": 4.1739,
+      "Luteal": 3.4139
+    }
+  },
+  "deep_sleep_min": {
+    "label": "Deep sleep (min)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 3.8,
+    "friedman_p": 0.2838861307598328,
+    "kendalls_w_effect_size": 0.03,
+    "phase_means": {
+      "Menstrual": 75.814,
+      "Follicular": 78.022,
+      "Fertility": 75.211,
+      "Luteal": 77.545
+    },
+    "phase_sems": {
+      "Menstrual": 1.6153,
+      "Follicular": 1.8042,
+      "Fertility": 2.132,
+      "Luteal": 1.9933
+    }
+  }
+}

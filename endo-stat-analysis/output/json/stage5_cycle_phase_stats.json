@@ -1,0 +1,767 @@
+{
+  "wrist_temperature": {
+    "label": "Wrist temp deviation (\u00b0C from baseline)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 12.09,
+    "friedman_p": 0.007095233547108714,
+    "kendalls_w_effect_size": 0.096,
+    "phase_means": {
+      "Menstrual": -1.678,
+      "Follicular": -1.71,
+      "Fertility": -1.668,
+      "Luteal": -1.566
+    },
+    "phase_sems": {
+      "Menstrual": 0.1125,
+      "Follicular": 0.1032,
+      "Fertility": 0.096,
+      "Luteal": 0.0976
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.47996,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.009,
+        "p_bonf": 0.05399
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.91135,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.00138,
+        "p_bonf": 0.00829
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.49556,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.00318,
+        "p_bonf": 0.01907
+      }
+    }
+  },
+  "nightly_temp": {
+    "label": "Nightly skin temp (\u00b0C)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 30.29,
+    "friedman_p": 1.2016794384082953e-06,
+    "kendalls_w_effect_size": 0.24,
+    "phase_means": {
+      "Menstrual": 33.792,
+      "Follicular": 33.736,
+      "Fertility": 33.706,
+      "Luteal": 33.965
+    },
+    "phase_sems": {
+      "Menstrual": 0.1068,
+      "Follicular": 0.089,
+      "Fertility": 0.1075,
+      "Luteal": 0.1127
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.10183,
+        "p_bonf": 0.61097
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.00031,
+        "p_bonf": 0.00183
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.03361,
+        "p_bonf": 0.20164
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 1e-05,
+        "p_bonf": 3e-05
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.72895,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 1e-05,
+        "p_bonf": 8e-05
+      }
+    }
+  },
+  "resting_hr": {
+    "label": "Resting heart rate (bpm)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 1.57,
+    "friedman_p": 0.6658854092727029,
+    "kendalls_w_effect_size": 0.012,
+    "phase_means": {
+      "Menstrual": 54.903,
+      "Follicular": 56.479,
+      "Fertility": 55.89,
+      "Luteal": 55.791
+    },
+    "phase_sems": {
+      "Menstrual": 2.3036,
+      "Follicular": 2.0395,
+      "Fertility": 2.1068,
+      "Luteal": 2.2661
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.33299,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.46463,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.99013,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.94083,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.27983,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.80455,
+        "p_bonf": 1.0
+      }
+    }
+  },
+  "hrv_rmssd": {
+    "label": "HRV (RMSSD, ms)",
+    "n_subjects_paired": 39,
+    "friedman_chi2": 29.25,
+    "friedman_p": 1.9879542137358773e-06,
+    "kendalls_w_effect_size": 0.25,
+    "phase_means": {
+      "Menstrual": 58.599,
+      "Follicular": 57.485,
+      "Fertility": 54.048,
+      "Luteal": 52.083
+    },
+    "phase_sems": {
+      "Menstrual": 3.8554,
+      "Follicular": 3.7488,
+      "Fertility": 3.7128,
+      "Luteal": 3.5149
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.77726,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 1e-05
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0045,
+        "p_bonf": 0.027
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 1e-05
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.00018,
+        "p_bonf": 0.00108
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.04138,
+        "p_bonf": 0.24831
+      }
+    }
+  },
+  "resp_rate": {
+    "label": "Respiratory rate (breaths/min)",
+    "n_subjects_paired": 39,
+    "friedman_chi2": 29.62,
+    "friedman_p": 1.6625880465516497e-06,
+    "kendalls_w_effect_size": 0.253,
+    "phase_means": {
+      "Menstrual": 15.755,
+      "Follicular": 15.387,
+      "Fertility": 15.545,
+      "Luteal": 15.795
+    },
+    "phase_sems": {
+      "Menstrual": 0.3062,
+      "Follicular": 0.2997,
+      "Fertility": 0.3065,
+      "Luteal": 0.311
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.00262,
+        "p_bonf": 0.01569
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.17113,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.01488,
+        "p_bonf": 0.08931
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.00224,
+        "p_bonf": 0.01345
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.01681,
+        "p_bonf": 0.10087
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.00684,
+        "p_bonf": 0.04107
+      }
+    }
+  },
+  "sleep_efficiency": {
+    "label": "Sleep efficiency (%)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 6.18,
+    "friedman_p": 0.10321903344248448,
+    "kendalls_w_effect_size": 0.049,
+    "phase_means": {
+      "Menstrual": 92.675,
+      "Follicular": 93.142,
+      "Fertility": 92.847,
+      "Luteal": 92.417
+    },
+    "phase_sems": {
+      "Menstrual": 1.0032,
+      "Follicular": 0.8447,
+      "Fertility": 0.9623,
+      "Luteal": 1.1679
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.31461,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.35204,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.52752,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.02997,
+        "p_bonf": 0.1798
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.33927,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.14827,
+        "p_bonf": 0.88961
+      }
+    }
+  },
+  "heart_rate": {
+    "label": "Heart rate (bpm)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 27.86,
+    "friedman_p": 3.891639584219702e-06,
+    "kendalls_w_effect_size": 0.221,
+    "phase_means": {
+      "Menstrual": 79.021,
+      "Follicular": 78.587,
+      "Fertility": 79.918,
+      "Luteal": 80.8
+    },
+    "phase_sems": {
+      "Menstrual": 1.0144,
+      "Follicular": 0.9202,
+      "Fertility": 0.9357,
+      "Luteal": 0.9433
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.71966,
+        "p_bonf": 1.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 9e-05,
+        "p_bonf": 0.00057
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.02669,
+        "p_bonf": 0.16016
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 1e-05,
+        "p_bonf": 8e-05
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.00628,
+        "p_bonf": 0.03767
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.05849,
+        "p_bonf": 0.35095
+      }
+    }
+  },
+  "cramps_ord": {
+    "label": "Cramps",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 77.87,
+    "friedman_p": 8.794786873394994e-17,
+    "kendalls_w_effect_size": 0.618,
+    "phase_means": {
+      "Menstrual": 1.095,
+      "Follicular": 0.247,
+      "Fertility": 0.283,
+      "Luteal": 0.427
+    },
+    "phase_sems": {
+      "Menstrual": 0.1128,
+      "Follicular": 0.0809,
+      "Fertility": 0.0741,
+      "Luteal": 0.0853
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.00041,
+        "p_bonf": 0.00245
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.2804,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.00162,
+        "p_bonf": 0.00969
+      }
+    }
+  },
+  "bloating_ord": {
+    "label": "Bloating",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 26.44,
+    "friedman_p": 7.716246014583922e-06,
+    "kendalls_w_effect_size": 0.21,
+    "phase_means": {
+      "Menstrual": 1.248,
+      "Follicular": 0.754,
+      "Fertility": 0.807,
+      "Luteal": 0.944
+    },
+    "phase_sems": {
+      "Menstrual": 0.1459,
+      "Follicular": 0.1185,
+      "Fertility": 0.1226,
+      "Luteal": 0.1342
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.0,
+        "p_bonf": 1e-05
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0015,
+        "p_bonf": 0.00899
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 3e-05
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.0265,
+        "p_bonf": 0.15898
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.62392,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.09255,
+        "p_bonf": 0.55527
+      }
+    }
+  },
+  "moodswing_ord": {
+    "label": "Mood swings",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 7.0,
+    "friedman_p": 0.07189777249646441,
+    "kendalls_w_effect_size": 0.056,
+    "phase_means": {
+      "Menstrual": 0.98,
+      "Follicular": 0.726,
+      "Fertility": 0.76,
+      "Luteal": 0.885
+    },
+    "phase_sems": {
+      "Menstrual": 0.1322,
+      "Follicular": 0.1083,
+      "Fertility": 0.116,
+      "Luteal": 0.1247
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.00118,
+        "p_bonf": 0.00708
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0841,
+        "p_bonf": 0.5046
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.00432,
+        "p_bonf": 0.02592
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.02907,
+        "p_bonf": 0.1744
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.70075,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.06244,
+        "p_bonf": 0.37464
+      }
+    }
+  },
+  "fatigue_ord": {
+    "label": "Fatigue",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 11.06,
+    "friedman_p": 0.011418695828568384,
+    "kendalls_w_effect_size": 0.088,
+    "phase_means": {
+      "Menstrual": 1.768,
+      "Follicular": 1.572,
+      "Fertility": 1.557,
+      "Luteal": 1.603
+    },
+    "phase_sems": {
+      "Menstrual": 0.1352,
+      "Follicular": 0.1237,
+      "Fertility": 0.1403,
+      "Luteal": 0.1305
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.00738,
+        "p_bonf": 0.0443
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.00738,
+        "p_bonf": 0.0443
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0203,
+        "p_bonf": 0.1218
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.85277,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.56417,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.49302,
+        "p_bonf": 1.0
+      }
+    }
+  },
+  "flow_volume_ord": {
+    "label": "Flow volume",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 105.42,
+    "friedman_p": 1.0630781167887572e-22,
+    "kendalls_w_effect_size": 0.837,
+    "phase_means": {
+      "Menstrual": 2.15,
+      "Follicular": 0.343,
+      "Fertility": 0.131,
+      "Luteal": 0.122
+    },
+    "phase_sems": {
+      "Menstrual": 0.0936,
+      "Follicular": 0.0571,
+      "Fertility": 0.0728,
+      "Luteal": 0.0836
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 2e-05
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.43263,
+        "p_bonf": 1.0
+      }
+    }
+  },
+  "sorebreasts_ord": {
+    "label": "Breast tenderness",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 39.29,
+    "friedman_p": 1.5062360480137984e-08,
+    "kendalls_w_effect_size": 0.312,
+    "phase_means": {
+      "Menstrual": 0.557,
+      "Follicular": 0.172,
+      "Fertility": 0.223,
+      "Luteal": 0.465
+    },
+    "phase_sems": {
+      "Menstrual": 0.0966,
+      "Follicular": 0.0639,
+      "Fertility": 0.0683,
+      "Luteal": 0.0915
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.0,
+        "p_bonf": 1e-05
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.06974,
+        "p_bonf": 0.41845
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 2e-05,
+        "p_bonf": 0.00012
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.0001,
+        "p_bonf": 0.00058
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.09004,
+        "p_bonf": 0.54021
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.00138,
+        "p_bonf": 0.00829
+      }
+    }
+  },
+  "indigestion_ord": {
+    "label": "Indigestion",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 13.54,
+    "friedman_p": 0.003611127101183631,
+    "kendalls_w_effect_size": 0.107,
+    "phase_means": {
+      "Menstrual": 0.976,
+      "Follicular": 0.703,
+      "Fertility": 0.7,
+      "Luteal": 0.782
+    },
+    "phase_sems": {
+      "Menstrual": 0.1335,
+      "Follicular": 0.1164,
+      "Fertility": 0.1089,
+      "Luteal": 0.1202
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.0002,
+        "p_bonf": 0.0012
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.02458,
+        "p_bonf": 0.1475
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.00025,
+        "p_bonf": 0.0015
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.38754,
+        "p_bonf": 1.0
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.9159,
+        "p_bonf": 1.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.50296,
+        "p_bonf": 1.0
+      }
+    }
+  },
+  "lh": {
+    "label": "LH (mIU/mL)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 75.0,
+    "friedman_p": 3.6233193554446757e-16,
+    "kendalls_w_effect_size": 0.595,
+    "phase_means": {
+      "Menstrual": 4.445,
+      "Follicular": 5.119,
+      "Fertility": 10.763,
+      "Luteal": 4.216
+    },
+    "phase_sems": {
+      "Menstrual": 0.2528,
+      "Follicular": 0.3939,
+      "Fertility": 0.6619,
+      "Luteal": 0.2683
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.01583,
+        "p_bonf": 0.09495
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.1313,
+        "p_bonf": 0.7878
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.00193,
+        "p_bonf": 0.01156
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      }
+    }
+  },
+  "estrogen": {
+    "label": "Estrogen (E3G, ng/mL)",
+    "n_subjects_paired": 42,
+    "friedman_chi2": 94.71,
+    "friedman_p": 2.126751718459123e-20,
+    "kendalls_w_effect_size": 0.752,
+    "phase_means": {
+      "Menstrual": 96.949,
+      "Follicular": 108.928,
+      "Fertility": 184.748,
+      "Luteal": 153.21
+    },
+    "phase_sems": {
+      "Menstrual": 6.4081,
+      "Follicular": 8.4,
+      "Fertility": 12.5121,
+      "Luteal": 12.1167
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.01269,
+        "p_bonf": 0.07615
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.0,
+        "p_bonf": 0.0
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 5e-05,
+        "p_bonf": 0.00032
+      }
+    }
+  },
+  "pdg": {
+    "label": "PDG / progesterone metabolite (\u00b5g/mL)",
+    "n_subjects_paired": 19,
+    "friedman_chi2": 42.98,
+    "friedman_p": 2.4864616837888207e-09,
+    "kendalls_w_effect_size": 0.754,
+    "phase_means": {
+      "Menstrual": 3.556,
+      "Follicular": 3.314,
+      "Fertility": 5.014,
+      "Luteal": 10.65
+    },
+    "phase_sems": {
+      "Menstrual": 0.5962,
+      "Follicular": 0.5855,
+      "Fertility": 0.7582,
+      "Luteal": 1.0446
+    },
+    "posthoc_wilcoxon": {
+      "Menstrual_vs_Follicular": {
+        "p_raw": 0.02041,
+        "p_bonf": 0.12247
+      },
+      "Menstrual_vs_Luteal": {
+        "p_raw": 0.0,
+        "p_bonf": 2e-05
+      },
+      "Menstrual_vs_Fertility": {
+        "p_raw": 0.00027,
+        "p_bonf": 0.0016
+      },
+      "Follicular_vs_Luteal": {
+        "p_raw": 1e-05,
+        "p_bonf": 5e-05
+      },
+      "Follicular_vs_Fertility": {
+        "p_raw": 0.00064,
+        "p_bonf": 0.00387
+      },
+      "Luteal_vs_Fertility": {
+        "p_raw": 1e-05,
+        "p_bonf": 5e-05
+      }
+    }
+  }
+}

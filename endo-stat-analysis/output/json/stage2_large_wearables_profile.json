@@ -1,0 +1,2409 @@
+{
+  "heart_rate.csv": {
+    "file": "heart_rate.csv",
+    "n_rows": 63100276,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 39812695,
+      "2024": 23287581
+    },
+    "missingness_frac": {
+      "bpm": 0.0,
+      "confidence": 0.0
+    },
+    "value_stats": {
+      "n": 63100276,
+      "mean": 79.6714,
+      "std": 17.2146,
+      "min": 30.0,
+      "max": 213.0,
+      "percentiles_approx": {
+        "p1": 50.0,
+        "p5": 56.0,
+        "p25": 67.0,
+        "p50": 78.0,
+        "p75": 89.0,
+        "p95": 110.0,
+        "p99": 134.0
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 84,
+        "n_rows": 465611,
+        "distinct_days_with_data": 82,
+        "day_coverage_frac": 0.976
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 1114362,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 90,
+        "n_rows": 979419,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "4_2022": {
+        "span_days": 90,
+        "n_rows": 953824,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 0.933
+      },
+      "6_2022": {
+        "span_days": 90,
+        "n_rows": 946736,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 1065998,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "8_2022": {
+        "span_days": 72,
+        "n_rows": 739354,
+        "distinct_days_with_data": 65,
+        "day_coverage_frac": 0.903
+      },
+      "9_2022": {
+        "span_days": 90,
+        "n_rows": 1046999,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2024": {
+        "span_days": 100,
+        "n_rows": 1248553,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 1025830,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 978247,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 90,
+        "n_rows": 1006865,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2022": {
+        "span_days": 90,
+        "n_rows": 1047980,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 1197337,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 90,
+        "n_rows": 1066232,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 1186934,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 90,
+        "n_rows": 1093579,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 1180894,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 90,
+        "n_rows": 1084183,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "16_2022": {
+        "span_days": 90,
+        "n_rows": 1009745,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "18_2022": {
+        "span_days": 90,
+        "n_rows": 1088467,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 1124978,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 90,
+        "n_rows": 1073703,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "20_2022": {
+        "span_days": 89,
+        "n_rows": 1031548,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "20_2024": {
+        "span_days": 101,
+        "n_rows": 1260805,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 89,
+        "n_rows": 999573,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "22_2024": {
+        "span_days": 100,
+        "n_rows": 1245855,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 87,
+        "n_rows": 744743,
+        "distinct_days_with_data": 67,
+        "day_coverage_frac": 0.77
+      },
+      "24_2022": {
+        "span_days": 88,
+        "n_rows": 1053378,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "26_2022": {
+        "span_days": 90,
+        "n_rows": 1107785,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "26_2024": {
+        "span_days": 120,
+        "n_rows": 1518307,
+        "distinct_days_with_data": 120,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 90,
+        "n_rows": 1099358,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 654022,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 0.981
+      },
+      "29_2022": {
+        "span_days": 29,
+        "n_rows": 324461,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 1.0
+      },
+      "30_2024": {
+        "span_days": 101,
+        "n_rows": 1132536,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 90,
+        "n_rows": 957431,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 378915,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 90,
+        "n_rows": 1052413,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "33_2024": {
+        "span_days": 104,
+        "n_rows": 1314459,
+        "distinct_days_with_data": 104,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 1083074,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 90,
+        "n_rows": 1081927,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2022": {
+        "span_days": 90,
+        "n_rows": 1095525,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2024": {
+        "span_days": 111,
+        "n_rows": 1279606,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.919
+      },
+      "39_2022": {
+        "span_days": 89,
+        "n_rows": 1024834,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "40_2022": {
+        "span_days": 86,
+        "n_rows": 714755,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.965
+      },
+      "41_2022": {
+        "span_days": 90,
+        "n_rows": 1121538,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 101,
+        "n_rows": 1278980,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 90,
+        "n_rows": 1066618,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "42_2024": {
+        "span_days": 123,
+        "n_rows": 1398428,
+        "distinct_days_with_data": 114,
+        "day_coverage_frac": 0.927
+      },
+      "43_2022": {
+        "span_days": 90,
+        "n_rows": 992292,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "43_2024": {
+        "span_days": 96,
+        "n_rows": 1178978,
+        "distinct_days_with_data": 96,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 90,
+        "n_rows": 1138465,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "45_2022": {
+        "span_days": 90,
+        "n_rows": 1022753,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "46_2022": {
+        "span_days": 90,
+        "n_rows": 1119651,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "47_2022": {
+        "span_days": 84,
+        "n_rows": 999329,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 1.0
+      },
+      "47_2024": {
+        "span_days": 103,
+        "n_rows": 1293051,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 90,
+        "n_rows": 884704,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "48_2024": {
+        "span_days": 100,
+        "n_rows": 1134702,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 30,
+        "n_rows": 283011,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 0.967
+      },
+      "50_2022": {
+        "span_days": 90,
+        "n_rows": 1004642,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "50_2024": {
+        "span_days": 103,
+        "n_rows": 1301994,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      }
+    }
+  },
+  "calories.csv": {
+    "file": "calories.csv",
+    "n_rows": 20166975,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 5320570,
+      "2024": 14846405
+    },
+    "missingness_frac": {
+      "calories": 0.0
+    },
+    "value_stats": {
+      "n": 20166975,
+      "mean": 0.7693,
+      "std": 0.8812,
+      "min": 0.0,
+      "max": 25.57,
+      "percentiles_approx": {
+        "p1": 0.1799,
+        "p5": 0.23,
+        "p25": 0.23,
+        "p50": 0.44,
+        "p75": 1.0,
+        "p95": 2.0,
+        "p99": 5.0
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "4_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "6_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "8_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2024": {
+        "span_days": 100,
+        "n_rows": 763200,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 633600,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 756000,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 734400,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 741600,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "16_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 705600,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "20_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "20_2024": {
+        "span_days": 101,
+        "n_rows": 777600,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "22_2024": {
+        "span_days": 100,
+        "n_rows": 770400,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "24_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "26_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "26_2024": {
+        "span_days": 120,
+        "n_rows": 907200,
+        "distinct_days_with_data": 120,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 756000,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.99
+      },
+      "29_2022": {
+        "span_days": 60,
+        "n_rows": 86400,
+        "distinct_days_with_data": 60,
+        "day_coverage_frac": 1.0
+      },
+      "30_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "30_2024": {
+        "span_days": 101,
+        "n_rows": 770400,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 244800,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "33_2024": {
+        "span_days": 104,
+        "n_rows": 799200,
+        "distinct_days_with_data": 104,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2024": {
+        "span_days": 111,
+        "n_rows": 777600,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.919
+      },
+      "39_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "40_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 101,
+        "n_rows": 777600,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "42_2024": {
+        "span_days": 122,
+        "n_rows": 856805,
+        "distinct_days_with_data": 113,
+        "day_coverage_frac": 0.926
+      },
+      "43_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "43_2024": {
+        "span_days": 96,
+        "n_rows": 734400,
+        "distinct_days_with_data": 96,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "45_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "46_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "47_2022": {
+        "span_days": 87,
+        "n_rows": 125050,
+        "distinct_days_with_data": 87,
+        "day_coverage_frac": 1.0
+      },
+      "47_2024": {
+        "span_days": 103,
+        "n_rows": 792000,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "48_2024": {
+        "span_days": 100,
+        "n_rows": 756000,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 38,
+        "n_rows": 54720,
+        "distinct_days_with_data": 38,
+        "day_coverage_frac": 1.0
+      },
+      "50_2022": {
+        "span_days": 90,
+        "n_rows": 129600,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "50_2024": {
+        "span_days": 103,
+        "n_rows": 792000,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      }
+    }
+  },
+  "distance.csv": {
+    "file": "distance.csv",
+    "n_rows": 7666949,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 2013749,
+      "2024": 5653200
+    },
+    "missingness_frac": {
+      "distance": 0.0
+    },
+    "value_stats": {
+      "n": 7666949,
+      "mean": 333.3903,
+      "std": 1364.9802,
+      "min": 0.0,
+      "max": 126494.0,
+      "percentiles_approx": {
+        "p1": 0.0,
+        "p5": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p95": 1891.0,
+        "p99": 7080.3
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 84,
+        "n_rows": 20261,
+        "distinct_days_with_data": 81,
+        "day_coverage_frac": 0.964
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 45067,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 90,
+        "n_rows": 32892,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "4_2022": {
+        "span_days": 90,
+        "n_rows": 54217,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.978
+      },
+      "6_2022": {
+        "span_days": 90,
+        "n_rows": 45284,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 49533,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "8_2022": {
+        "span_days": 72,
+        "n_rows": 37075,
+        "distinct_days_with_data": 65,
+        "day_coverage_frac": 0.903
+      },
+      "9_2022": {
+        "span_days": 90,
+        "n_rows": 44894,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2024": {
+        "span_days": 100,
+        "n_rows": 331766,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 43287,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 243384,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 90,
+        "n_rows": 57323,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2022": {
+        "span_days": 90,
+        "n_rows": 55188,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 289084,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 90,
+        "n_rows": 52420,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 321015,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 90,
+        "n_rows": 51556,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 288901,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 90,
+        "n_rows": 55024,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "16_2022": {
+        "span_days": 89,
+        "n_rows": 54206,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.989
+      },
+      "18_2022": {
+        "span_days": 90,
+        "n_rows": 52743,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 224461,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 90,
+        "n_rows": 45153,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "20_2022": {
+        "span_days": 89,
+        "n_rows": 53325,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "20_2024": {
+        "span_days": 101,
+        "n_rows": 294216,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 89,
+        "n_rows": 36960,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "22_2024": {
+        "span_days": 100,
+        "n_rows": 276071,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 87,
+        "n_rows": 30738,
+        "distinct_days_with_data": 67,
+        "day_coverage_frac": 0.77
+      },
+      "24_2022": {
+        "span_days": 88,
+        "n_rows": 60195,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "26_2022": {
+        "span_days": 90,
+        "n_rows": 52042,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "26_2024": {
+        "span_days": 120,
+        "n_rows": 324771,
+        "distinct_days_with_data": 120,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 90,
+        "n_rows": 51922,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 256268,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.99
+      },
+      "29_2022": {
+        "span_days": 29,
+        "n_rows": 14797,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 1.0
+      },
+      "30_2022": {
+        "span_days": 89,
+        "n_rows": 54531,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "30_2024": {
+        "span_days": 101,
+        "n_rows": 325257,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 90,
+        "n_rows": 59711,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 110853,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 90,
+        "n_rows": 56345,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "33_2024": {
+        "span_days": 104,
+        "n_rows": 344950,
+        "distinct_days_with_data": 104,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 38305,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 90,
+        "n_rows": 57798,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2022": {
+        "span_days": 90,
+        "n_rows": 62561,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2024": {
+        "span_days": 111,
+        "n_rows": 305902,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.919
+      },
+      "39_2022": {
+        "span_days": 89,
+        "n_rows": 51842,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "40_2022": {
+        "span_days": 86,
+        "n_rows": 35422,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.965
+      },
+      "41_2022": {
+        "span_days": 90,
+        "n_rows": 52910,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 101,
+        "n_rows": 277154,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 90,
+        "n_rows": 62693,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "42_2024": {
+        "span_days": 123,
+        "n_rows": 259110,
+        "distinct_days_with_data": 114,
+        "day_coverage_frac": 0.927
+      },
+      "43_2022": {
+        "span_days": 90,
+        "n_rows": 44024,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "43_2024": {
+        "span_days": 96,
+        "n_rows": 221323,
+        "distinct_days_with_data": 96,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 90,
+        "n_rows": 52927,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "45_2022": {
+        "span_days": 90,
+        "n_rows": 46410,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "46_2022": {
+        "span_days": 90,
+        "n_rows": 71286,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "47_2022": {
+        "span_days": 84,
+        "n_rows": 50781,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 1.0
+      },
+      "47_2024": {
+        "span_days": 103,
+        "n_rows": 398715,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 90,
+        "n_rows": 46080,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "48_2024": {
+        "span_days": 100,
+        "n_rows": 242901,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 30,
+        "n_rows": 13830,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 0.967
+      },
+      "50_2022": {
+        "span_days": 90,
+        "n_rows": 60191,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "50_2024": {
+        "span_days": 103,
+        "n_rows": 317098,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      }
+    }
+  },
+  "steps.csv": {
+    "file": "steps.csv",
+    "n_rows": 7666949,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 2013749,
+      "2024": 5653200
+    },
+    "missingness_frac": {
+      "steps": 0.0
+    },
+    "value_stats": {
+      "n": 7666949,
+      "mean": 12.1124,
+      "std": 88.6215,
+      "min": 0.0,
+      "max": 23637.0,
+      "percentiles_approx": {
+        "p1": 0.0,
+        "p5": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 9.0,
+        "p95": 79.05,
+        "p99": 116.0
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 84,
+        "n_rows": 20261,
+        "distinct_days_with_data": 81,
+        "day_coverage_frac": 0.964
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 45067,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 90,
+        "n_rows": 32892,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "4_2022": {
+        "span_days": 90,
+        "n_rows": 54217,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.978
+      },
+      "6_2022": {
+        "span_days": 90,
+        "n_rows": 45284,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 49533,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "8_2022": {
+        "span_days": 72,
+        "n_rows": 37075,
+        "distinct_days_with_data": 65,
+        "day_coverage_frac": 0.903
+      },
+      "9_2022": {
+        "span_days": 90,
+        "n_rows": 44894,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2024": {
+        "span_days": 100,
+        "n_rows": 331766,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 43287,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 243384,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 90,
+        "n_rows": 57323,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2022": {
+        "span_days": 90,
+        "n_rows": 55188,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 289084,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 90,
+        "n_rows": 52420,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 321015,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 90,
+        "n_rows": 51556,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 288901,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 90,
+        "n_rows": 55024,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "16_2022": {
+        "span_days": 89,
+        "n_rows": 54206,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.989
+      },
+      "18_2022": {
+        "span_days": 90,
+        "n_rows": 52743,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 224461,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 90,
+        "n_rows": 45153,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "20_2022": {
+        "span_days": 89,
+        "n_rows": 53325,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "20_2024": {
+        "span_days": 101,
+        "n_rows": 294216,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 89,
+        "n_rows": 36960,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "22_2024": {
+        "span_days": 100,
+        "n_rows": 276071,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 87,
+        "n_rows": 30738,
+        "distinct_days_with_data": 67,
+        "day_coverage_frac": 0.77
+      },
+      "24_2022": {
+        "span_days": 88,
+        "n_rows": 60195,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "26_2022": {
+        "span_days": 90,
+        "n_rows": 52042,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "26_2024": {
+        "span_days": 120,
+        "n_rows": 324771,
+        "distinct_days_with_data": 120,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 90,
+        "n_rows": 51922,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 256268,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.99
+      },
+      "29_2022": {
+        "span_days": 29,
+        "n_rows": 14797,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 1.0
+      },
+      "30_2022": {
+        "span_days": 89,
+        "n_rows": 54531,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "30_2024": {
+        "span_days": 101,
+        "n_rows": 325257,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 90,
+        "n_rows": 59711,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 110853,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 90,
+        "n_rows": 56345,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "33_2024": {
+        "span_days": 104,
+        "n_rows": 344950,
+        "distinct_days_with_data": 104,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 38305,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 90,
+        "n_rows": 57798,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2022": {
+        "span_days": 90,
+        "n_rows": 62561,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2024": {
+        "span_days": 111,
+        "n_rows": 305902,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.919
+      },
+      "39_2022": {
+        "span_days": 89,
+        "n_rows": 51842,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "40_2022": {
+        "span_days": 86,
+        "n_rows": 35422,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.965
+      },
+      "41_2022": {
+        "span_days": 90,
+        "n_rows": 52910,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 101,
+        "n_rows": 277154,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 90,
+        "n_rows": 62693,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "42_2024": {
+        "span_days": 123,
+        "n_rows": 259110,
+        "distinct_days_with_data": 114,
+        "day_coverage_frac": 0.927
+      },
+      "43_2022": {
+        "span_days": 90,
+        "n_rows": 44024,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "43_2024": {
+        "span_days": 96,
+        "n_rows": 221323,
+        "distinct_days_with_data": 96,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 90,
+        "n_rows": 52927,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "45_2022": {
+        "span_days": 90,
+        "n_rows": 46410,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "46_2022": {
+        "span_days": 90,
+        "n_rows": 71286,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "47_2022": {
+        "span_days": 84,
+        "n_rows": 50781,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 1.0
+      },
+      "47_2024": {
+        "span_days": 103,
+        "n_rows": 398715,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 90,
+        "n_rows": 46080,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "48_2024": {
+        "span_days": 100,
+        "n_rows": 242901,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 30,
+        "n_rows": 13830,
+        "distinct_days_with_data": 29,
+        "day_coverage_frac": 0.967
+      },
+      "50_2022": {
+        "span_days": 90,
+        "n_rows": 60191,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "50_2024": {
+        "span_days": 103,
+        "n_rows": 317098,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      }
+    }
+  },
+  "wrist_temperature.csv": {
+    "file": "wrist_temperature.csv",
+    "n_rows": 6856019,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 4215949,
+      "2024": 2640070
+    },
+    "missingness_frac": {
+      "temperature_diff_from_baseline": 0.0
+    },
+    "value_stats": {
+      "n": 6856019,
+      "mean": -1.7369,
+      "std": 2.237,
+      "min": -10.6001,
+      "max": 6.4742,
+      "percentiles_approx": {
+        "p1": -7.5743,
+        "p5": -5.879,
+        "p25": -3.1386,
+        "p50": -1.4218,
+        "p75": -0.0158,
+        "p95": 1.3688,
+        "p99": 2.1909
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 81,
+        "n_rows": 24563,
+        "distinct_days_with_data": 39,
+        "day_coverage_frac": 0.481
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 123727,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 88,
+        "n_rows": 105692,
+        "distinct_days_with_data": 79,
+        "day_coverage_frac": 0.898
+      },
+      "4_2022": {
+        "span_days": 86,
+        "n_rows": 86121,
+        "distinct_days_with_data": 65,
+        "day_coverage_frac": 0.756
+      },
+      "6_2022": {
+        "span_days": 86,
+        "n_rows": 77367,
+        "distinct_days_with_data": 62,
+        "day_coverage_frac": 0.721
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 123117,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.978
+      },
+      "8_2022": {
+        "span_days": 70,
+        "n_rows": 78247,
+        "distinct_days_with_data": 60,
+        "day_coverage_frac": 0.857
+      },
+      "9_2022": {
+        "span_days": 89,
+        "n_rows": 116184,
+        "distinct_days_with_data": 87,
+        "day_coverage_frac": 0.978
+      },
+      "9_2024": {
+        "span_days": 99,
+        "n_rows": 139285,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 109836,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.956
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 108864,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 88,
+        "n_rows": 104995,
+        "distinct_days_with_data": 78,
+        "day_coverage_frac": 0.886
+      },
+      "12_2022": {
+        "span_days": 88,
+        "n_rows": 119180,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 145050,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 74,
+        "n_rows": 101576,
+        "distinct_days_with_data": 72,
+        "day_coverage_frac": 0.973
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 140950,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 88,
+        "n_rows": 111725,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 0.955
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 133285,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 88,
+        "n_rows": 121263,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "16_2022": {
+        "span_days": 85,
+        "n_rows": 101528,
+        "distinct_days_with_data": 78,
+        "day_coverage_frac": 0.918
+      },
+      "18_2022": {
+        "span_days": 88,
+        "n_rows": 117855,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 131570,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 86,
+        "n_rows": 106152,
+        "distinct_days_with_data": 78,
+        "day_coverage_frac": 0.907
+      },
+      "20_2022": {
+        "span_days": 87,
+        "n_rows": 111933,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.977
+      },
+      "20_2024": {
+        "span_days": 100,
+        "n_rows": 137481,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 88,
+        "n_rows": 102998,
+        "distinct_days_with_data": 80,
+        "day_coverage_frac": 0.909
+      },
+      "22_2024": {
+        "span_days": 99,
+        "n_rows": 140780,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 84,
+        "n_rows": 69052,
+        "distinct_days_with_data": 55,
+        "day_coverage_frac": 0.655
+      },
+      "24_2022": {
+        "span_days": 85,
+        "n_rows": 103971,
+        "distinct_days_with_data": 77,
+        "day_coverage_frac": 0.906
+      },
+      "26_2022": {
+        "span_days": 88,
+        "n_rows": 105866,
+        "distinct_days_with_data": 77,
+        "day_coverage_frac": 0.875
+      },
+      "26_2024": {
+        "span_days": 119,
+        "n_rows": 166098,
+        "distinct_days_with_data": 119,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 88,
+        "n_rows": 117863,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.966
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 87695,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.99
+      },
+      "29_2022": {
+        "span_days": 25,
+        "n_rows": 25539,
+        "distinct_days_with_data": 20,
+        "day_coverage_frac": 0.8
+      },
+      "30_2022": {
+        "span_days": 87,
+        "n_rows": 108437,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 0.966
+      },
+      "30_2024": {
+        "span_days": 100,
+        "n_rows": 122372,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 87,
+        "n_rows": 97433,
+        "distinct_days_with_data": 76,
+        "day_coverage_frac": 0.874
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 45788,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 88,
+        "n_rows": 110294,
+        "distinct_days_with_data": 82,
+        "day_coverage_frac": 0.932
+      },
+      "33_2024": {
+        "span_days": 103,
+        "n_rows": 147083,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 124473,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 87,
+        "n_rows": 115709,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.954
+      },
+      "38_2022": {
+        "span_days": 87,
+        "n_rows": 113246,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.954
+      },
+      "38_2024": {
+        "span_days": 110,
+        "n_rows": 140847,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 0.918
+      },
+      "39_2022": {
+        "span_days": 87,
+        "n_rows": 113352,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.954
+      },
+      "40_2022": {
+        "span_days": 84,
+        "n_rows": 68492,
+        "distinct_days_with_data": 66,
+        "day_coverage_frac": 0.786
+      },
+      "41_2022": {
+        "span_days": 87,
+        "n_rows": 121606,
+        "distinct_days_with_data": 87,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 100,
+        "n_rows": 136428,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 88,
+        "n_rows": 114134,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.966
+      },
+      "42_2024": {
+        "span_days": 122,
+        "n_rows": 158913,
+        "distinct_days_with_data": 113,
+        "day_coverage_frac": 0.926
+      },
+      "43_2022": {
+        "span_days": 88,
+        "n_rows": 106542,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.977
+      },
+      "43_2024": {
+        "span_days": 95,
+        "n_rows": 134193,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 88,
+        "n_rows": 116146,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 0.955
+      },
+      "45_2022": {
+        "span_days": 88,
+        "n_rows": 106068,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.966
+      },
+      "46_2022": {
+        "span_days": 86,
+        "n_rows": 108514,
+        "distinct_days_with_data": 79,
+        "day_coverage_frac": 0.919
+      },
+      "47_2022": {
+        "span_days": 81,
+        "n_rows": 105161,
+        "distinct_days_with_data": 79,
+        "day_coverage_frac": 0.975
+      },
+      "47_2024": {
+        "span_days": 102,
+        "n_rows": 142338,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 86,
+        "n_rows": 87837,
+        "distinct_days_with_data": 74,
+        "day_coverage_frac": 0.86
+      },
+      "48_2024": {
+        "span_days": 99,
+        "n_rows": 134978,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 28,
+        "n_rows": 24403,
+        "distinct_days_with_data": 19,
+        "day_coverage_frac": 0.679
+      },
+      "50_2022": {
+        "span_days": 87,
+        "n_rows": 107752,
+        "distinct_days_with_data": 82,
+        "day_coverage_frac": 0.943
+      },
+      "50_2024": {
+        "span_days": 102,
+        "n_rows": 146072,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      }
+    }
+  },
+  "estimated_oxygen_variation.csv": {
+    "file": "estimated_oxygen_variation.csv",
+    "n_rows": 3070312,
+    "n_subjects": 42,
+    "study_interval_counts": {
+      "2022": 1926693,
+      "2024": 1143619
+    },
+    "missingness_frac": {
+      "infrared_to_red_signal_ratio": 0.0
+    },
+    "value_stats": {
+      "n": 3070312,
+      "mean": 1.0587,
+      "std": 17.6436,
+      "min": -101.0,
+      "max": 102.0,
+      "percentiles_approx": {
+        "p1": -52.0,
+        "p5": -28.0,
+        "p25": -3.0,
+        "p50": 0.0,
+        "p75": 4.0,
+        "p95": 34.0,
+        "p99": 59.0
+      }
+    },
+    "subject_adherence": {
+      "1_2022": {
+        "span_days": 83,
+        "n_rows": 35085,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 1.0
+      },
+      "2_2022": {
+        "span_days": 90,
+        "n_rows": 51548,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "3_2022": {
+        "span_days": 90,
+        "n_rows": 48406,
+        "distinct_days_with_data": 84,
+        "day_coverage_frac": 0.933
+      },
+      "4_2022": {
+        "span_days": 88,
+        "n_rows": 31009,
+        "distinct_days_with_data": 62,
+        "day_coverage_frac": 0.705
+      },
+      "6_2022": {
+        "span_days": 89,
+        "n_rows": 36877,
+        "distinct_days_with_data": 82,
+        "day_coverage_frac": 0.921
+      },
+      "7_2022": {
+        "span_days": 90,
+        "n_rows": 48579,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "8_2022": {
+        "span_days": 72,
+        "n_rows": 31993,
+        "distinct_days_with_data": 63,
+        "day_coverage_frac": 0.875
+      },
+      "9_2022": {
+        "span_days": 90,
+        "n_rows": 52451,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "9_2024": {
+        "span_days": 100,
+        "n_rows": 53583,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "10_2022": {
+        "span_days": 90,
+        "n_rows": 52552,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "10_2024": {
+        "span_days": 99,
+        "n_rows": 53838,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.859
+      },
+      "11_2022": {
+        "span_days": 90,
+        "n_rows": 50058,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2022": {
+        "span_days": 90,
+        "n_rows": 52063,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "12_2024": {
+        "span_days": 102,
+        "n_rows": 56577,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 1.0
+      },
+      "13_2022": {
+        "span_days": 90,
+        "n_rows": 52089,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 0.922
+      },
+      "13_2024": {
+        "span_days": 99,
+        "n_rows": 66585,
+        "distinct_days_with_data": 99,
+        "day_coverage_frac": 1.0
+      },
+      "14_2022": {
+        "span_days": 90,
+        "n_rows": 52881,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "14_2024": {
+        "span_days": 100,
+        "n_rows": 61510,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "15_2022": {
+        "span_days": 90,
+        "n_rows": 56074,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "16_2022": {
+        "span_days": 90,
+        "n_rows": 43958,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "18_2022": {
+        "span_days": 90,
+        "n_rows": 46159,
+        "distinct_days_with_data": 88,
+        "day_coverage_frac": 0.978
+      },
+      "18_2024": {
+        "span_days": 100,
+        "n_rows": 45254,
+        "distinct_days_with_data": 95,
+        "day_coverage_frac": 0.95
+      },
+      "19_2022": {
+        "span_days": 90,
+        "n_rows": 55928,
+        "distinct_days_with_data": 87,
+        "day_coverage_frac": 0.967
+      },
+      "20_2022": {
+        "span_days": 89,
+        "n_rows": 49491,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "20_2024": {
+        "span_days": 101,
+        "n_rows": 63062,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "22_2022": {
+        "span_days": 89,
+        "n_rows": 52410,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "22_2024": {
+        "span_days": 100,
+        "n_rows": 61241,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "23_2022": {
+        "span_days": 87,
+        "n_rows": 38331,
+        "distinct_days_with_data": 69,
+        "day_coverage_frac": 0.793
+      },
+      "24_2022": {
+        "span_days": 87,
+        "n_rows": 42229,
+        "distinct_days_with_data": 86,
+        "day_coverage_frac": 0.989
+      },
+      "26_2022": {
+        "span_days": 90,
+        "n_rows": 49986,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "26_2024": {
+        "span_days": 120,
+        "n_rows": 72843,
+        "distinct_days_with_data": 120,
+        "day_coverage_frac": 1.0
+      },
+      "27_2022": {
+        "span_days": 90,
+        "n_rows": 54641,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "27_2024": {
+        "span_days": 103,
+        "n_rows": 64612,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.99
+      },
+      "29_2022": {
+        "span_days": 27,
+        "n_rows": 12987,
+        "distinct_days_with_data": 24,
+        "day_coverage_frac": 0.889
+      },
+      "30_2022": {
+        "span_days": 90,
+        "n_rows": 49988,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.944
+      },
+      "30_2024": {
+        "span_days": 101,
+        "n_rows": 69598,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 0.99
+      },
+      "32_2022": {
+        "span_days": 90,
+        "n_rows": 41878,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "32_2024": {
+        "span_days": 35,
+        "n_rows": 16101,
+        "distinct_days_with_data": 34,
+        "day_coverage_frac": 0.971
+      },
+      "33_2022": {
+        "span_days": 90,
+        "n_rows": 52645,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "33_2024": {
+        "span_days": 104,
+        "n_rows": 60266,
+        "distinct_days_with_data": 104,
+        "day_coverage_frac": 1.0
+      },
+      "34_2022": {
+        "span_days": 90,
+        "n_rows": 58684,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "37_2022": {
+        "span_days": 90,
+        "n_rows": 50276,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "38_2022": {
+        "span_days": 90,
+        "n_rows": 46040,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "38_2024": {
+        "span_days": 111,
+        "n_rows": 57227,
+        "distinct_days_with_data": 102,
+        "day_coverage_frac": 0.919
+      },
+      "39_2022": {
+        "span_days": 89,
+        "n_rows": 55110,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 1.0
+      },
+      "40_2022": {
+        "span_days": 86,
+        "n_rows": 38750,
+        "distinct_days_with_data": 77,
+        "day_coverage_frac": 0.895
+      },
+      "41_2022": {
+        "span_days": 90,
+        "n_rows": 51282,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "41_2024": {
+        "span_days": 101,
+        "n_rows": 60959,
+        "distinct_days_with_data": 101,
+        "day_coverage_frac": 1.0
+      },
+      "42_2022": {
+        "span_days": 90,
+        "n_rows": 40807,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "42_2024": {
+        "span_days": 123,
+        "n_rows": 57943,
+        "distinct_days_with_data": 114,
+        "day_coverage_frac": 0.927
+      },
+      "43_2022": {
+        "span_days": 90,
+        "n_rows": 53980,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "43_2024": {
+        "span_days": 96,
+        "n_rows": 54034,
+        "distinct_days_with_data": 96,
+        "day_coverage_frac": 1.0
+      },
+      "44_2022": {
+        "span_days": 90,
+        "n_rows": 47439,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "45_2022": {
+        "span_days": 90,
+        "n_rows": 54738,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "46_2022": {
+        "span_days": 90,
+        "n_rows": 41996,
+        "distinct_days_with_data": 89,
+        "day_coverage_frac": 0.989
+      },
+      "47_2022": {
+        "span_days": 83,
+        "n_rows": 45183,
+        "distinct_days_with_data": 83,
+        "day_coverage_frac": 1.0
+      },
+      "47_2024": {
+        "span_days": 103,
+        "n_rows": 58030,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      },
+      "48_2022": {
+        "span_days": 90,
+        "n_rows": 44762,
+        "distinct_days_with_data": 85,
+        "day_coverage_frac": 0.944
+      },
+      "48_2024": {
+        "span_days": 100,
+        "n_rows": 50652,
+        "distinct_days_with_data": 100,
+        "day_coverage_frac": 1.0
+      },
+      "49_2022": {
+        "span_days": 30,
+        "n_rows": 11615,
+        "distinct_days_with_data": 21,
+        "day_coverage_frac": 0.7
+      },
+      "50_2022": {
+        "span_days": 90,
+        "n_rows": 43735,
+        "distinct_days_with_data": 90,
+        "day_coverage_frac": 1.0
+      },
+      "50_2024": {
+        "span_days": 103,
+        "n_rows": 59704,
+        "distinct_days_with_data": 103,
+        "day_coverage_frac": 1.0
+      }
+    }
+  }
+}

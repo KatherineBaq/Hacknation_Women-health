@@ -1,0 +1,35 @@
+{
+  "n_patients_total": 34,
+  "n_with_both_ages": 27,
+  "dx_delay_years": {
+    "mean": 11.56,
+    "median": 10.5,
+    "std": 7.38,
+    "min": 0.0,
+    "max": 29.0
+  },
+  "predictors_of_delay_length": {
+    "comorbidity_count": {
+      "spearman_r": 0.192,
+      "p": 0.338
+    },
+    "age_at_menarche": {
+      "spearman_r": 0.112,
+      "p": 0.5773
+    },
+    "bmi": {
+      "spearman_r": -0.026,
+      "p": 0.8964
+    },
+    "n_surgeries": {
+      "spearman_r": -0.212,
+      "p": 0.2883
+    },
+    "family_history": {
+      "median_delay_yes": 10.2,
+      "median_delay_no": 11.0,
+      "p": 0.6328
+    }
+  },
+  "note": "N=27 is underpowered for anything but large predictor effects -- none of the tested predictors reached significance here; the headline delay itself is the finding."
+}
